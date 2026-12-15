@@ -25,8 +25,7 @@ $(document).ready(function () {
             lbDate.addClass('lbdate')
             lbDate.html(strDate)
             liReview.append(lbDate)
-            liReview.append('&nbsp;&nbsp;&nbsp;&nbsp;')
-            liReview.append(review.title || 'untitled')
+            liReview.append($('<span class="lbtitle"/>').html(review.title || 'untitled'))
             liReview.attr('idx', i)
             liReview.click(function (e) {
                 var idxClicked = $(this).attr('idx')

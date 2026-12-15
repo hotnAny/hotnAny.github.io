@@ -63,6 +63,24 @@ body {
   width: var(--list-width);
 }
 
+/* Date and title as two columns, so a long title wraps under itself
+   instead of under the date. The 4ch gap replaces the old four &nbsp;. */
+#ulPosts li {
+  display: flex;
+  gap: 4ch;
+}
+
+#ulPosts .lbdate {
+  flex-shrink: 0;
+}
+
+/* On phones the fixed footer covers the list; let it sit below the list. */
+@media (max-width: 42rem) {
+  div.copyright {
+    position: static;
+  }
+}
+
 a:link {
   color: #000000;
   border-bottom: 1px dotted #000;

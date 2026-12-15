@@ -56,8 +56,7 @@ $(document).ready(function () {
 			lbDate.addClass('lbdate')
 			lbDate.html(strDate)
 			liPost.append(lbDate)
-			liPost.append('&nbsp;&nbsp;&nbsp;&nbsp;')
-			liPost.append(post.title || 'untitled')
+			liPost.append($('<span class="lbtitle"/>').html(post.title || 'untitled'))
 			liPost.attr('idx', i)
 			liPost.click(function (e) {
 				var idxClicked = $(this).attr('idx')

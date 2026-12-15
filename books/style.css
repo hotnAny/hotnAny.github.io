@@ -56,6 +56,24 @@ body {
   --list-width: min(90vw, 680px);
 }
 
+/* Date and title as two columns, so a long title wraps under itself
+   instead of under the date. The 4ch gap replaces the old four &nbsp;. */
+li.booklist {
+  display: flex;
+  gap: 4ch;
+}
+
+li.booklist .lbdate {
+  flex-shrink: 0;
+}
+
+/* On phones the fixed footer covers the list; let it sit below the list. */
+@media (max-width: 42rem) {
+  div.copyright {
+    position: static;
+  }
+}
+
 ul.booklist {
   margin: 0 auto;
   padding-left: 0px;
